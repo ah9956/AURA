@@ -1,0 +1,11 @@
+# AURA Python dependencies
+# Requires Python >= 3.11.
+#
+# Install from the repository root:
+#   python -m pip install -r requirements.txt
+#
+# This installs AURA's backend in editable mode plus its declared
+# OpenStreetMap, SUMO, and testing extras. Core dependencies and version
+# ranges are maintained in backend/pyproject.toml.
+
+-e ./backend[osm,sumo,test]

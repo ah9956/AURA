@@ -1,0 +1,19 @@
+[simulation]
+demand_duration_seconds = 900
+simulation_duration_seconds = 1800
+step_length_seconds = 1
+minimum_trip_distance_m = 500
+queue_output_period_seconds = 10
+time_to_teleport_seconds = -1
+seed = 41024
+vehicle_class = "passenger"
+vehicle_composition = { passenger = 1.0 }
+
+[scenarios.low]
+period_seconds = 15
+
+[scenarios.medium]
+period_seconds = 5
+
+[scenarios.high]
+period_seconds = 2.5

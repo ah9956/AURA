@@ -1,0 +1,1127 @@
+{
+  "generated_at": "2026-11-27T07:24:10.129182+00:00",
+  "known_limitations": [
+    "Conditional passenger access rules are conservatively excluded, not evaluated by time.",
+    "A selected conditional turn restriction stops generation because SUMO 1.18 cannot encode its time condition safely.",
+    "Destination-only and permit-only roads are not available to ordinary passenger routes.",
+    "Bus-only roads are preserved in a separate OSM PBF; no bus SUMO network is generated.",
+    "OSM lane, speed, direction, name, and turn-restriction attributes are only as complete as the source mapping.",
+    "Type-map speeds and lane counts are documented estimates used only when OSM provides no value."
+  ],
+  "network_build": {
+    "coordinate_system": {
+      "actual_projection": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs",
+      "left_hand_traffic": true,
+      "network_location_metadata": {
+        "convBoundary": "0.00,-0.00,3756.76,4140.35",
+        "netOffset": "-316877.55,-3726469.43",
+        "origBoundary": "73.024729,33.662230,73.065029,33.712863",
+        "projParameter": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs"
+      },
+      "projection_validated": true,
+      "requested_crs": "WGS84 / UTM zone 43N (EPSG:32643)",
+      "requested_projection": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs"
+    },
+    "geographic_edge_boundary_wgs84": {
+      "east": 73.058,
+      "north": 33.695,
+      "south": 33.675,
+      "west": 73.036
+    },
+    "netconvert_command": [
+      "/home/abdul-hannan/AURA/.venv/lib/python3.12/site-packages/sumo/bin/netconvert",
+      "--osm-files",
+      "/home/abdul-hannan/AURA/data/generated/pilot_a/.aura-osm-build-0ap31q0d/islamabad-passenger.osm",
+      "--type-files",
+      "/home/abdul-hannan/AURA/scripts/osm/islamabad-car.typ.xml",
+      "--output-file",
+      "/home/abdul-hannan/AURA/data/generated/pilot_a/.aura-osm-build-0ap31q0d/islamabad-passenger.net.xml",
+      "--proj",
+      "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs",
+      "--osm.all-attributes",
+      "--osm.lane-access",
+      "--keep-edges.in-geo-boundary",
+      "73.036,33.675,73.058,33.695",
+      "--lefthand"
+    ],
+    "netconvert_exit_code": 0,
+    "netconvert_warnings": [
+      "Warning: Could not find corresponding edge or compatible lane for free-floating pt stop '12122904413' (Chaman Stop). Thus, it will be removed!",
+      "Warning: Could not find corresponding edge or compatible lane for free-floating pt stop '12476007292' (Chamman Metro Station). Thus, it will be removed!",
+      "Warning: Found sharp turn with radius 3.60 at the end of edge '-22980047#0'.",
+      "Warning: Found sharp turn with radius 5.55 at the start of edge '-23327843'.",
+      "Warning: Found sharp turn with radius 8.86 at the start of edge '-23509917#3'.",
+      "Warning: Found sharp turn with radius 5.63 at the end of edge '-723544506'.",
+      "Warning: Found angle of 108.63 degrees at edge '-817856776#1', segment 0.",
+      "Warning: Found sharp turn with radius 4.09 at the start of edge '-817856776#1'.",
+      "Warning: Found sharp turn with radius 3.60 at the start of edge '22980047#0'.",
+      "Warning: Found sharp turn with radius 5.55 at the end of edge '23327843'.",
+      "Warning: Found sharp turn with radius 5.63 at the start of edge '723544506'.",
+      "Warning: Found angle of 108.63 degrees at edge '817856776#1', segment 0.",
+      "Warning: Shape for junction '4503858007' has distance 25.03 to its given position.",
+      "Warning: Shape for junction '4503900114' has distance 20.40 to its given position.",
+      "Warning: Shape for junction '5347714312' has distance 39.82 to its given position.",
+      "Warning: Shape for junction '5347714319' has distance 20.55 to its given position.",
+      "Warning: The traffic light '14109621583' does not control any links; it will not be build.",
+      "Warning: Could not build program '0' for traffic light '14109621583'",
+      "Warning: The traffic light '61990126' does not control any links; it will not be build.",
+      "Warning: Could not build program '0' for traffic light '61990126'",
+      "Warning: Speed of straight connection '9664635#1_0->21059621#0_0' reduced by 9.88 due to turning radius of 8.36 (length=3.60, angle=42.27).",
+      "Warning: Speed of straight connection '9664635#1_1->21059621#0_1' reduced by 12.39 due to turning radius of 3.32 (length=1.20, angle=42.27).",
+      "Warning: Speed of straight connection '-453684649_0->-690021578#2_0' reduced by 5.36 due to turning radius of 3.45 (length=1.10, angle=38.69).",
+      "Warning: 6 total messages of type: Found sharp turn with radius % at the start of edge '%'."
+    ],
+    "osmium_xml_conversion_command": [
+      "/usr/bin/osmium",
+      "cat",
+      "--output-format",
+      "osm",
+      "--output",
+      "/home/abdul-hannan/AURA/data/generated/pilot_a/.aura-osm-build-0ap31q0d/islamabad-passenger.osm",
+      "/home/abdul-hannan/AURA/data/generated/pilot_a/.aura-osm-build-0ap31q0d/islamabad-passenger.osm.pbf"
+    ]
+  },
+  "outputs": {
+    "files": {
+      "bus_only_osm": {
+        "bytes": 2369,
+        "path": "data/generated/pilot_a/islamabad-bus-only.osm.pbf"
+      },
+      "generation_report": {
+        "path": "data/generated/pilot_a/generation-report.json"
+      },
+      "passenger_osm": {
+        "bytes": 32295,
+        "path": "data/generated/pilot_a/islamabad-passenger.osm.pbf"
+      },
+      "sumo_config": {
+        "bytes": 185,
+        "path": "data/generated/pilot_a/islamabad-passenger.sumocfg"
+      },
+      "sumo_network": {
+        "bytes": 4405335,
+        "path": "data/generated/pilot_a/islamabad-passenger.net.xml"
+      },
+      "validation_report": {
+        "bytes": 24107,
+        "path": "data/generated/pilot_a/validation-report.json"
+      }
+    },
+    "road_counts": {
+      "bus_only": {
+        "highway_ways_by_category": {
+          "busway": 34
+        },
+        "nodes": 125,
+        "restriction_relations": 0,
+        "ways": 34
+      },
+      "passenger": {
+        "highway_ways_by_category": {
+          "living_street": 5,
+          "primary": 13,
+          "primary_link": 20,
+          "residential": 238,
+          "secondary": 28,
+          "secondary_link": 12,
+          "service": 108,
+          "tertiary": 24,
+          "tertiary_link": 8,
+          "trunk": 6,
+          "trunk_link": 22,
+          "unclassified": 36
+        },
+        "nodes": 2056,
+        "restriction_relations": 0,
+        "ways": 520
+      }
+    }
+  },
+  "schema_version": 1,
+  "selection": {
+    "bus_only_highways": [
+      "bus_guideway",
+      "busway"
+    ],
+    "bus_only_service_subtypes": [
+      "bus"
+    ],
+    "conditional_access_keys_excluded": {},
+    "decision_counts_by_reason": {
+      "eligible_road_class_default": 520,
+      "explicit_designated": 34,
+      "explicit_private": 1,
+      "non_motor_road_class": 47,
+      "service_subtype_drive-through": 2,
+      "service_subtype_parking_aisle": 11
+    },
+    "excluded_highway_way_counts": {
+      "footway": 27,
+      "path": 10,
+      "pedestrian": 1,
+      "service": 14,
+      "steps": 9
+    },
+    "excluded_service_subtypes": [
+      "drive-through",
+      "driveway",
+      "emergency_access",
+      "parking_aisle"
+    ],
+    "excluded_way_counts_by_reason_and_highway": {
+      "explicit_private": {
+        "service": 1
+      },
+      "non_motor_road_class": {
+        "footway": 27,
+        "path": 10,
+        "pedestrian": 1,
+        "steps": 9
+      },
+      "service_subtype_drive-through": {
+        "service": 2
+      },
+      "service_subtype_parking_aisle": {
+        "service": 11
+      }
+    },
+    "input_highway_way_counts": {
+      "busway": 34,
+      "footway": 27,
+      "living_street": 5,
+      "path": 10,
+      "pedestrian": 1,
+      "primary": 13,
+      "primary_link": 20,
+      "residential": 238,
+      "secondary": 28,
+      "secondary_link": 12,
+      "service": 122,
+      "steps": 9,
+      "tertiary": 24,
+      "tertiary_link": 8,
+      "trunk": 6,
+      "trunk_link": 22,
+      "unclassified": 36
+    },
+    "osm_traffic_signal_node_count": 16,
+    "passenger_access_allowed_values": [
+      "yes",
+      "permissive",
+      "designated"
+    ],
+    "passenger_access_precedence": [
+      "access",
+      "vehicle",
+      "motor_vehicle",
+      "motorcar"
+    ],
+    "passenger_access_restrictions": {
+      "conditional": "entire way excluded pending explicit time-rule support",
+      "destination": "excluded from ordinary through routing",
+      "no_private_permit": "excluded",
+      "unknown_value": "excluded"
+    },
+    "passenger_highways": [
+      "living_street",
+      "motorway",
+      "motorway_link",
+      "primary",
+      "primary_link",
+      "residential",
+      "secondary",
+      "secondary_link",
+      "service",
+      "tertiary",
+      "tertiary_link",
+      "trunk",
+      "trunk_link",
+      "unclassified"
+    ],
+    "source_metadata_tags_on_passenger_roads": {
+      "lanes": 71,
+      "maxspeed": 54,
+      "name": 225,
+      "oneway": 126,
+      "ref": 6
+    },
+    "turn_restrictions": {
+      "excluded": {},
+      "input_relation_count": 0,
+      "passenger_relations": [],
+      "retained_bus_count": 0,
+      "retained_passenger_count": 0
+    },
+    "unconditional_access_defaults": "eligible configured road classes are included unless an explicit restriction is present; public service roads are retained"
+  },
+  "source": {
+    "effective_input_file": "data/generated/pilot_a/.aura-osm-build-0ap31q0d/bounded-input.osm.pbf",
+    "geographic_bounds_wgs84": {
+      "east": 73.0700184,
+      "north": 33.7128632,
+      "south": 33.6462526,
+      "west": 72.9788572
+    },
+    "input_file": "data/osm/extracts/islamabad-initial.osm.pbf",
+    "object_counts": {
+      "nodes": 6627,
+      "relations": 7,
+      "ways": 1370
+    },
+    "requested_bounds_wgs84": {
+      "east": 73.058,
+      "north": 33.695,
+      "south": 33.675,
+      "west": 73.036
+    },
+    "sha256": "3cbf8430eb64c723f2677391c5da1b128b5c707b604f99341459f796a8d603e7"
+  },
+  "validation": {
+    "access_validation": {
+      "all_network_edges_allow_passenger": true,
+      "bus_only_ways_in_car_network": [],
+      "excluded_ways_in_network": [],
+      "non_passenger_edge_count": 0,
+      "passed": true
+    },
+    "alternative_route_validation": {
+      "minimum_separation_m": 1000.0,
+      "pairs": [
+        {
+          "destination_signal_id": "189132858",
+          "disjointness": "directed SUMO road edges",
+          "edge_disjoint_route_count": 2,
+          "origin_signal_id": "83703355",
+          "straight_line_separation_m": 2042.61
+        },
+        {
+          "destination_signal_id": "189132858",
+          "disjointness": "directed SUMO road edges",
+          "edge_disjoint_route_count": 2,
+          "origin_signal_id": "245438342",
+          "straight_line_separation_m": 2025.96
+        },
+        {
+          "destination_signal_id": "189132858",
+          "disjointness": "directed SUMO road edges",
+          "edge_disjoint_route_count": 2,
+          "origin_signal_id": "210591146",
+          "straight_line_separation_m": 1775.49
+        }
+      ],
+      "passed": true,
+      "status": "validated",
+      "tested_signal_pair_count": 8
+    },
+    "invariants": {
+      "all_network_edges_allow_passenger": true,
+      "bus_only_ways_absent_from_car_network": true,
+      "excluded_ways_absent_from_network": true,
+      "oneway_validation_passed": true,
+      "passenger_route_validation_passed": true,
+      "pilot_alternative_routes_passed": true,
+      "pilot_signal_connections_passed": true,
+      "projection_matches_requested": true,
+      "sumo_load_passed": true,
+      "turn_restriction_validation_passed": true
+    },
+    "network": {
+      "connectivity": {
+        "all_components": [
+          {
+            "bounds_m": {
+              "max_x": 3756.76,
+              "max_y": 4140.35,
+              "min_x": 0.0,
+              "min_y": -0.0
+            },
+            "bounds_wgs84": {
+              "east": 73.06546573720854,
+              "north": 33.70031724601897,
+              "south": 33.66235452481241,
+              "west": 73.02411440897215
+            },
+            "edge_count": 2040,
+            "node_count": 877
+          },
+          {
+            "bounds_m": {
+              "max_x": 1148.76,
+              "max_y": 2544.01,
+              "min_x": 1019.18,
+              "min_y": 2433.07
+            },
+            "bounds_wgs84": {
+              "east": 73.03685320855605,
+              "north": 33.68548376840547,
+              "south": 33.684461534230486,
+              "west": 73.03543324941295
+            },
+            "edge_count": 14,
+            "node_count": 8
+          },
+          {
+            "bounds_m": {
+              "max_x": 1131.59,
+              "max_y": 3485.41,
+              "min_x": 1029.23,
+              "min_y": 3420.42
+            },
+            "bounds_wgs84": {
+              "east": 73.03646561872229,
+              "north": 33.69396666427044,
+              "south": 33.69336328756624,
+              "west": 73.03534846764526
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1106.79,
+              "max_y": 3521.53,
+              "min_x": 974.69,
+              "min_y": 3439.68
+            },
+            "bounds_wgs84": {
+              "east": 73.03619423347259,
+              "north": 33.69428799988955,
+              "south": 33.69352754131208,
+              "west": 73.03475290917574
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1132.35,
+              "max_y": 2799.63,
+              "min_x": 1065.48,
+              "min_y": 2757.71
+            },
+            "bounds_wgs84": {
+              "east": 73.03660971048947,
+              "north": 33.687785132016714,
+              "south": 33.68739579892068,
+              "west": 73.03588005937291
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1111.61,
+              "max_y": 2838.04,
+              "min_x": 1043.88,
+              "min_y": 2794.58
+            },
+            "bounds_wgs84": {
+              "east": 73.03637851253932,
+              "north": 33.688127807182354,
+              "south": 33.687724443578475,
+              "west": 73.03563926837488
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 3277.26,
+              "max_y": 3567.94,
+              "min_x": 3120.04,
+              "min_y": 3470.69
+            },
+            "bounds_wgs84": {
+              "east": 73.05959380410717,
+              "north": 33.695076294386865,
+              "south": 33.69417301734315,
+              "west": 73.05787863087608
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 3160.97,
+              "max_y": 3618.29,
+              "min_x": 3065.47,
+              "min_y": 3561.5
+            },
+            "bounds_wgs84": {
+              "east": 73.05832132630637,
+              "north": 33.69551044885379,
+              "south": 33.694982339041346,
+              "west": 73.0572799303778
+            },
+            "edge_count": 2,
+            "node_count": 2
+          }
+        ],
+        "component_count": 8,
+        "definition": "weakly connected components of passenger-allowed edges",
+        "disconnected_component_count": 7,
+        "isolated_single_edge_component_count": 0,
+        "largest_component_edge_count": 2040,
+        "largest_components": [
+          {
+            "bounds_m": {
+              "max_x": 3756.76,
+              "max_y": 4140.35,
+              "min_x": 0.0,
+              "min_y": -0.0
+            },
+            "bounds_wgs84": {
+              "east": 73.06546573720854,
+              "north": 33.70031724601897,
+              "south": 33.66235452481241,
+              "west": 73.02411440897215
+            },
+            "edge_count": 2040,
+            "node_count": 877
+          },
+          {
+            "bounds_m": {
+              "max_x": 1148.76,
+              "max_y": 2544.01,
+              "min_x": 1019.18,
+              "min_y": 2433.07
+            },
+            "bounds_wgs84": {
+              "east": 73.03685320855605,
+              "north": 33.68548376840547,
+              "south": 33.684461534230486,
+              "west": 73.03543324941295
+            },
+            "edge_count": 14,
+            "node_count": 8
+          },
+          {
+            "bounds_m": {
+              "max_x": 1131.59,
+              "max_y": 3485.41,
+              "min_x": 1029.23,
+              "min_y": 3420.42
+            },
+            "bounds_wgs84": {
+              "east": 73.03646561872229,
+              "north": 33.69396666427044,
+              "south": 33.69336328756624,
+              "west": 73.03534846764526
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1106.79,
+              "max_y": 3521.53,
+              "min_x": 974.69,
+              "min_y": 3439.68
+            },
+            "bounds_wgs84": {
+              "east": 73.03619423347259,
+              "north": 33.69428799988955,
+              "south": 33.69352754131208,
+              "west": 73.03475290917574
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1132.35,
+              "max_y": 2799.63,
+              "min_x": 1065.48,
+              "min_y": 2757.71
+            },
+            "bounds_wgs84": {
+              "east": 73.03660971048947,
+              "north": 33.687785132016714,
+              "south": 33.68739579892068,
+              "west": 73.03588005937291
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 1111.61,
+              "max_y": 2838.04,
+              "min_x": 1043.88,
+              "min_y": 2794.58
+            },
+            "bounds_wgs84": {
+              "east": 73.03637851253932,
+              "north": 33.688127807182354,
+              "south": 33.687724443578475,
+              "west": 73.03563926837488
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 3277.26,
+              "max_y": 3567.94,
+              "min_x": 3120.04,
+              "min_y": 3470.69
+            },
+            "bounds_wgs84": {
+              "east": 73.05959380410717,
+              "north": 33.695076294386865,
+              "south": 33.69417301734315,
+              "west": 73.05787863087608
+            },
+            "edge_count": 2,
+            "node_count": 2
+          },
+          {
+            "bounds_m": {
+              "max_x": 3160.97,
+              "max_y": 3618.29,
+              "min_x": 3065.47,
+              "min_y": 3561.5
+            },
+            "bounds_wgs84": {
+              "east": 73.05832132630637,
+              "north": 33.69551044885379,
+              "south": 33.694982339041346,
+              "west": 73.0572799303778
+            },
+            "edge_count": 2,
+            "node_count": 2
+          }
+        ]
+      },
+      "edge_count": 2066,
+      "edge_geometry": {
+        "edge_centers_outside_requested_bounds": 87,
+        "observed_vertex_bounds_wgs84": {
+          "east": 73.06502857507802,
+          "north": 33.70007727384847,
+          "south": 33.66296808472406,
+          "west": 73.02472858204871
+        },
+        "shape_vertex_count": 5441,
+        "vertices_outside_requested_bounds": 375
+      },
+      "edge_type_counts": {
+        "highway.living_street": 14,
+        "highway.primary": 30,
+        "highway.primary_link": 22,
+        "highway.residential": 1242,
+        "highway.secondary": 98,
+        "highway.secondary_link": 20,
+        "highway.service": 312,
+        "highway.tertiary": 116,
+        "highway.tertiary_link": 11,
+        "highway.trunk": 17,
+        "highway.trunk_link": 29,
+        "highway.unclassified": 155
+      },
+      "junction_count": 897,
+      "junction_type_counts": {
+        "dead_end": 22,
+        "priority": 530,
+        "right_before_left": 336,
+        "traffic_light": 9
+      },
+      "location_metadata": {
+        "convBoundary": "0.00,-0.00,3756.76,4140.35",
+        "netOffset": "-316877.55,-3726469.43",
+        "origBoundary": "73.024729,33.662230,73.065029,33.712863",
+        "projParameter": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs"
+      },
+      "passenger_allowed_edge_count": 2066,
+      "traffic_light_connections": {
+        "logic_without_signal_junction": [],
+        "passed": true,
+        "signal_junction_count": 9,
+        "signal_junctions_without_logic": [],
+        "signal_logic_count": 9,
+        "signals": [
+          {
+            "controlled_connection_count": 5,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "incoming_edge_count": 2,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 2,
+            "position_wgs84": {
+              "latitude": 33.68027078478655,
+              "longitude": 73.0371555530695
+            },
+            "signal_id": "135586905"
+          },
+          {
+            "controlled_connection_count": 5,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "incoming_edge_count": 2,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 2,
+            "position_wgs84": {
+              "latitude": 33.68033087881116,
+              "longitude": 73.03729418824113
+            },
+            "signal_id": "189132858"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.69151280827771,
+              "longitude": 73.04137223325475
+            },
+            "signal_id": "189146596"
+          },
+          {
+            "controlled_connection_count": 1,
+            "controlled_link_indices": [
+              "0"
+            ],
+            "incoming_edge_count": 1,
+            "inside_requested_boundary": false,
+            "outgoing_edge_count": 1,
+            "position_wgs84": {
+              "latitude": 33.69856137664983,
+              "longitude": 73.03808830256499
+            },
+            "signal_id": "208466804"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.694544757661355,
+              "longitude": 73.04610082769831
+            },
+            "signal_id": "210591146"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.69085728562899,
+              "longitude": 73.05515026260464
+            },
+            "signal_id": "245438342"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.69138252880747,
+              "longitude": 73.04147022607827
+            },
+            "signal_id": "80274699"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.694662174296816,
+              "longitude": 73.045998921963
+            },
+            "signal_id": "82768122"
+          },
+          {
+            "controlled_connection_count": 10,
+            "controlled_link_indices": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "incoming_edge_count": 3,
+            "inside_requested_boundary": true,
+            "outgoing_edge_count": 3,
+            "position_wgs84": {
+              "latitude": 33.690932961224945,
+              "longitude": 73.05530615974598
+            },
+            "signal_id": "83703355"
+          }
+        ],
+        "signals_without_controlled_connections": [],
+        "status": "validated"
+      },
+      "traffic_light_junction_count": 9,
+      "traffic_light_logic_count": 9
+    },
+    "oneway_validation": {
+      "direction_mismatch_edge_count": 0,
+      "explicit_oneway_way_count": 124,
+      "mapped_way_count": 124,
+      "passed": true,
+      "representation_complete": true,
+      "tested_network_edge_count": 296,
+      "unmapped_scope_note": null,
+      "unmapped_way_count": 0
+    },
+    "passed": true,
+    "passenger_route_validation": {
+      "duarouter_return_code": 0,
+      "expected_route_count": 3,
+      "minimum_separation_m": 1000.0,
+      "passed": true,
+      "route_count": 3,
+      "routes": [
+        {
+          "duarouter_passed": true,
+          "from_edge": "-22333555",
+          "path_edge_count": 44,
+          "path_length_m": 2905.9,
+          "straight_line_separation_m": 2846.07,
+          "to_edge": "-1227437746"
+        },
+        {
+          "duarouter_passed": true,
+          "from_edge": "1159723529#1",
+          "path_edge_count": 62,
+          "path_length_m": 5058.67,
+          "straight_line_separation_m": 2758.72,
+          "to_edge": "685315135#1"
+        },
+        {
+          "duarouter_passed": true,
+          "from_edge": "-22333555",
+          "path_edge_count": 45,
+          "path_length_m": 2882.9,
+          "straight_line_separation_m": 2453.29,
+          "to_edge": "-1148032163"
+        }
+      ]
+    },
+    "projection_validation": {
+      "actual": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs",
+      "expected": "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs",
+      "passed": true
+    },
+    "sumo_load": {
+      "passed": true,
+      "return_code": 0
+    },
+    "traffic_light_connection_validation": {
+      "logic_without_signal_junction": [],
+      "passed": true,
+      "signal_junction_count": 9,
+      "signal_junctions_without_logic": [],
+      "signal_logic_count": 9,
+      "signals": [
+        {
+          "controlled_connection_count": 5,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "incoming_edge_count": 2,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 2,
+          "position_wgs84": {
+            "latitude": 33.68027078478655,
+            "longitude": 73.0371555530695
+          },
+          "signal_id": "135586905"
+        },
+        {
+          "controlled_connection_count": 5,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "incoming_edge_count": 2,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 2,
+          "position_wgs84": {
+            "latitude": 33.68033087881116,
+            "longitude": 73.03729418824113
+          },
+          "signal_id": "189132858"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.69151280827771,
+            "longitude": 73.04137223325475
+          },
+          "signal_id": "189146596"
+        },
+        {
+          "controlled_connection_count": 1,
+          "controlled_link_indices": [
+            "0"
+          ],
+          "incoming_edge_count": 1,
+          "inside_requested_boundary": false,
+          "outgoing_edge_count": 1,
+          "position_wgs84": {
+            "latitude": 33.69856137664983,
+            "longitude": 73.03808830256499
+          },
+          "signal_id": "208466804"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.694544757661355,
+            "longitude": 73.04610082769831
+          },
+          "signal_id": "210591146"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.69085728562899,
+            "longitude": 73.05515026260464
+          },
+          "signal_id": "245438342"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.69138252880747,
+            "longitude": 73.04147022607827
+          },
+          "signal_id": "80274699"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.694662174296816,
+            "longitude": 73.045998921963
+          },
+          "signal_id": "82768122"
+        },
+        {
+          "controlled_connection_count": 10,
+          "controlled_link_indices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "incoming_edge_count": 3,
+          "inside_requested_boundary": true,
+          "outgoing_edge_count": 3,
+          "position_wgs84": {
+            "latitude": 33.690932961224945,
+            "longitude": 73.05530615974598
+          },
+          "signal_id": "83703355"
+        }
+      ],
+      "signals_without_controlled_connections": [],
+      "status": "validated"
+    },
+    "turn_restriction_validation": {
+      "input_relation_count": 0,
+      "passed": true,
+      "results": [],
+      "status": "not_applicable_no_retained_restrictions"
+    },
+    "warnings": [
+      "retained road-edge geometry extends beyond the requested bounding box; SUMO keeps complete edges which intersect the boundary"
+    ]
+  },
+  "warnings": [
+    "Warning: 6 total messages of type: Found sharp turn with radius % at the start of edge '%'.",
+    "Warning: Could not build program '0' for traffic light '14109621583'",
+    "Warning: Could not build program '0' for traffic light '61990126'",
+    "Warning: Could not find corresponding edge or compatible lane for free-floating pt stop '12122904413' (Chaman Stop). Thus, it will be removed!",
+    "Warning: Could not find corresponding edge or compatible lane for free-floating pt stop '12476007292' (Chamman Metro Station). Thus, it will be removed!",
+    "Warning: Found angle of 108.63 degrees at edge '-817856776#1', segment 0.",
+    "Warning: Found angle of 108.63 degrees at edge '817856776#1', segment 0.",
+    "Warning: Found sharp turn with radius 3.60 at the end of edge '-22980047#0'.",
+    "Warning: Found sharp turn with radius 3.60 at the start of edge '22980047#0'.",
+    "Warning: Found sharp turn with radius 4.09 at the start of edge '-817856776#1'.",
+    "Warning: Found sharp turn with radius 5.55 at the end of edge '23327843'.",
+    "Warning: Found sharp turn with radius 5.55 at the start of edge '-23327843'.",
+    "Warning: Found sharp turn with radius 5.63 at the end of edge '-723544506'.",
+    "Warning: Found sharp turn with radius 5.63 at the start of edge '723544506'.",
+    "Warning: Found sharp turn with radius 8.86 at the start of edge '-23509917#3'.",
+    "Warning: Shape for junction '4503858007' has distance 25.03 to its given position.",
+    "Warning: Shape for junction '4503900114' has distance 20.40 to its given position.",
+    "Warning: Shape for junction '5347714312' has distance 39.82 to its given position.",
+    "Warning: Shape for junction '5347714319' has distance 20.55 to its given position.",
+    "Warning: Speed of straight connection '-453684649_0->-690021578#2_0' reduced by 5.36 due to turning radius of 3.45 (length=1.10, angle=38.69).",
+    "Warning: Speed of straight connection '9664635#1_0->21059621#0_0' reduced by 9.88 due to turning radius of 8.36 (length=3.60, angle=42.27).",
+    "Warning: Speed of straight connection '9664635#1_1->21059621#0_1' reduced by 12.39 due to turning radius of 3.32 (length=1.20, angle=42.27).",
+    "Warning: The traffic light '14109621583' does not control any links; it will not be build.",
+    "Warning: The traffic light '61990126' does not control any links; it will not be build.",
+    "retained road-edge geometry extends beyond the requested bounding box; SUMO keeps complete edges which intersect the boundary"
+  ]
+}

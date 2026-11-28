@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<types xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/types_file.xsd">
+    <type id="highway.motorway"       numLanes="2" speed="22.22" priority="14" oneway="true"  allow="passenger"/>
+    <type id="highway.motorway_link"  numLanes="1" speed="11.11" priority="13" oneway="true"  allow="passenger"/>
+    <type id="highway.trunk"          numLanes="1" speed="19.44" priority="12" oneway="false" allow="passenger"/>
+    <type id="highway.trunk_link"     numLanes="1" speed="11.11" priority="11" oneway="false" allow="passenger"/>
+    <type id="highway.primary"        numLanes="1" speed="13.89" priority="10" oneway="false" allow="passenger"/>
+    <type id="highway.primary_link"   numLanes="1" speed="9.72"  priority="9"  oneway="false" allow="passenger"/>
+    <type id="highway.secondary"     numLanes="1" speed="11.11" priority="8"  oneway="false" allow="passenger"/>
+    <type id="highway.secondary_link" numLanes="1" speed="8.33"  priority="7"  oneway="false" allow="passenger"/>
+    <type id="highway.tertiary"      numLanes="1" speed="9.72"  priority="6"  oneway="false" allow="passenger"/>
+    <type id="highway.tertiary_link" numLanes="1" speed="6.94"  priority="5"  oneway="false" allow="passenger"/>
+    <type id="highway.unclassified"  numLanes="1" speed="8.33"  priority="4"  oneway="false" allow="passenger"/>
+    <type id="highway.residential"   numLanes="1" speed="8.33"  priority="3"  oneway="false" allow="passenger"/>
+    <type id="highway.living_street" numLanes="1" speed="2.78"  priority="2"  oneway="false" allow="passenger"/>
+    <type id="highway.service"       numLanes="1" speed="5.56"  priority="1"  oneway="false" allow="passenger"/>
+</types>

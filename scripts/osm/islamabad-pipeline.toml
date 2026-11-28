@@ -1,0 +1,30 @@
+[selection]
+passenger_highways = [
+  "motorway",
+  "motorway_link",
+  "trunk",
+  "trunk_link",
+  "primary",
+  "primary_link",
+  "secondary",
+  "secondary_link",
+  "tertiary",
+  "tertiary_link",
+  "unclassified",
+  "residential",
+  "living_street",
+  "service",
+]
+bus_only_highways = ["busway", "bus_guideway"]
+excluded_service_subtypes = [
+  "driveway",
+  "parking_aisle",
+  "drive-through",
+  "emergency_access",
+]
+bus_only_service_subtypes = ["bus"]
+
+[network]
+projection = "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs"
+left_hand_traffic = true
+minimum_route_separation_m = 1000.0
